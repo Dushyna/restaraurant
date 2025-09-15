@@ -9,7 +9,7 @@ import java.util.Map;
 
 public class DishRepository {
     private final Map<Long, Dish> database = new HashMap<>();
-    private Long maxId;
+    private long maxId;
 
 
     public Dish save(Dish dish) {
